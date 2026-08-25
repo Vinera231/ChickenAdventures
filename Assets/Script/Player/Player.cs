@@ -12,7 +12,8 @@ public class Player : MonoBehaviour
     [SerializeField] private float _jump;
     [SerializeField] private float _delayWalk;
 
-    private int _groundCount;
+    private bool _isJump = true;
+    private bool _isGround;
     private float _currentWalkTime;
     private readonly List<AudioClip> _groundClips = new();
 
@@ -32,7 +33,7 @@ public class Player : MonoBehaviour
         if (collision.collider.TryGetComponent(out IGround ground))
         {
             _groundClips.Add(ground.Audio);
-            _groundCount++;
+            _isGround = true;
 
             SfXPlayer.Instance.PlayDrop();
         }
@@ -43,7 +44,7 @@ public class Player : MonoBehaviour
         if (collision.collider.TryGetComponent(out IGround ground))
         {
             _groundClips.Remove(ground.Audio);
-            _groundCount--;
+            _isGround = false;
         }
     }
 
@@ -53,12 +54,18 @@ public class Player : MonoBehaviour
     private void OnDisable() =>
         _reader.Jumped -= OnJump;
 
+    public void DisableJump() =>    
+        _isJump = false;
+    
+    public void EnableJump() =>    
+        _isJump = true;
+    
     public void CollectCoin(int amount)
     {
         CoinCollected?.Invoke(amount);
         SfXPlayer.Instance.PlayCoin();
     }
-  
+
     private void PlayWalkSound()
     {
         if (_currentWalkTime <= 0)
@@ -88,19 +95,21 @@ public class Player : MonoBehaviour
             _animation.PlayRun();
             PlayWalkSound();
         }
-        else       
-            _animation.PlayIdle();       
+        else
+            _animation.PlayIdle();
     }
 
     private void OnJump()
     {
-        if (_groundCount > 0)
+        if (_isJump && _isGround)
         {
+            _isGround = false;
             SfXPlayer.Instance.PlayJump();
             _rb.linearVelocity = new Vector2(_rb.linearVelocity.x, _jump);
-            _animation.PlayIdle();
         }
+            _animation.PlayIdle();
     }
+
 
     public void Kill()
     {
