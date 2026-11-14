@@ -9,6 +9,7 @@ public class DogZona : MonoBehaviour
 
     private bool _isOn = true;
     private bool _isSleep;
+
     private WaitForSeconds _waitSleep;
     private WaitForSeconds _waitCheer;
 
@@ -24,10 +25,10 @@ public class DogZona : MonoBehaviour
         if (collider.TryGetComponent(out Player player))
         {
             if (_isSleep == false)
-            {
+             {
                 SfXPlayer.Instance.PlayBarkSound();
-                _wake.PlayBarkingDog();
                 player.Kill();
+                _wake.PlayBarkingDog();
             }
         }
     }

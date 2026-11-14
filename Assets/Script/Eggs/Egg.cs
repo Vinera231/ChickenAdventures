@@ -3,8 +3,8 @@ using UnityEngine;
 public class Egg : MonoBehaviour
 {
     [SerializeField] private int _amount;
-    [SerializeField] private GameObject _eggInBirdNet;
-    [SerializeField] private ShowPanelWin _panelWin;
+    [SerializeField] private PickEgg _eggCollected;
+    [SerializeField] private CollectEggs _panelWin;
     
     private void OnTriggerEnter2D(Collider2D other)
     {
@@ -12,7 +12,7 @@ public class Egg : MonoBehaviour
         {
             player.CollectCoin(_amount);
             gameObject.SetActive(false);
-            _eggInBirdNet.SetActive(true);
+            _eggCollected.Pick();
             SfXPlayer.Instance.PlayPickEgg();
             _panelWin.AddEgg();
         }

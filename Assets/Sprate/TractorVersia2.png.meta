@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 86b5559959bfeb6499eee79006c18241
+guid: aa4a1763f7d635e46988e1e738846329
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3136982969550513928
-    second: TractorNew_0
+      213: -9002117981226644192
+    second: TractorVersia2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,30 +96,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: TractorNew_0
+      name: TractorVersia2_0
       rect:
         serializedVersion: 2
-        x: 62
-        y: 182
-        width: 966
-        height: 705
+        x: 7
+        y: 163
+        width: 1041
+        height: 746
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 807228ee36dc88b20800000000000000
-      internalID: 3136982969550513928
+      spriteID: 02d44de246d021380800000000000000
+      internalID: -9002117981226644192
       vertices: []
       indices: 
       edges: []
@@ -147,8 +134,7 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable:
-      TractorNew_0: 3136982969550513928
+    nameFileIdTable: {}
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

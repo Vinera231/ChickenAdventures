@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 8795357925172677644}
   - component: {fileID: 2139429193931154831}
   - component: {fileID: 5570594794512920745}
+  - component: {fileID: 2141429193674700555}
   m_Layer: 0
   m_Name: Egg_0
   m_TagString: Untagged
@@ -193,5 +194,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _amount: 50
-  _uniqueId: 
+  _eggCollected: {fileID: 2141429193674700555}
+  _panelWin: {fileID: 0}
+--- !u!114 &2141429193674700555
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2494596305544282797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a8aac08ed752144292370f8246f5332, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
   _eggInBirdNet: {fileID: 0}
+  _lastEggInBirdNet: {fileID: 0}

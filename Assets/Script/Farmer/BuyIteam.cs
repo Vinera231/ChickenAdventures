@@ -3,10 +3,10 @@ using UnityEngine;
 public class BuyIteam : MonoBehaviour
 {
     [SerializeField] private GameObject _iteam;
-    [SerializeField] private GameObject _egginBirdNet;
+    [SerializeField] private PickEgg _pickEgg;
     [SerializeField] private GameObject _dialog;
     [SerializeField] private GameObject _advicePanel;
-    [SerializeField] private ShowPanelWin _panelWin;
+    [SerializeField] private CollectEggs _panelWin;
     [SerializeField] private InputReader _reader;
     [SerializeField] private Score _score;
     [SerializeField] private int _price;
@@ -34,10 +34,9 @@ public class BuyIteam : MonoBehaviour
             _iteam.SetActive(false);
             _dialog.SetActive(false);
             _advicePanel.SetActive(true);
-            _egginBirdNet.SetActive(true);
+            _pickEgg.Pick();
             SfXPlayer.Instance.PlayPickEgg();
             _panelWin.AddEgg();
         }
-
     }
 }
