@@ -259,7 +259,13 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      SignForDog_0: -7976728228575528479
+      SignForDog_1: -7318659357173705900
+      SignForDog_2: -856480305542432117
+      SignForDog_3: -4549592591599674525
+      SignForDog_4: 4104644477160829256
+      SignForDog_5: -6383724398954095548
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

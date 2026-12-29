@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      TwoEgginBird_0: 7623899482146603884
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -134,7 +134,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      EggBierdinNet_0: 3776546164759349677
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
